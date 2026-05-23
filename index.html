@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grocery List</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://kit.fontawesome.com/8e7c793750.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div class="section-center">
+    <div class="todo-form">
+      <h3>Grocery List</h3>
+      <div class="form-control">
+        <input type="text" id="todo-input" placeholder="e.g. milk" />
+        <input type="button" class="add-btn" value="Add" />
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="filters">
+        <span class="active" id="all">All</span>
+        <span id="pending">Pending</span>
+        <span id="completed">Completed</span>
+      </div>
+      <button type="button" class="clear-btn">Clear all Items</button>
+    </div>
+
+    <div class="todo-container">
+      <div class="todo-list">
+        <!-- Todos will be added here dynamically by JavaScript -->
+      </div>
+
+      <div class="alert-message">
+        <span class="alert"></span>
+      </div>
+
+      <div id="counter">
+        <span class="counter-completed"></span>
+        <span class="counter-left"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
